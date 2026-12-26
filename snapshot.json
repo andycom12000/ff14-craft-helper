@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T11:18:25.238Z",
+  "generatedAt": "2026-12-26T10:48:12.199Z",
   "propertyId": "527587379",
   "windows": {
     "7d": {
       "window": {
         "days": 7,
-        "startDate": "2026-12-18",
-        "endDate": "2026-12-25"
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-26"
       },
       "glance": {
         "activeUsers": {
-          "total": 159,
-          "new": 79,
-          "returning": 84,
-          "returningPct": 0.5283018867924528
+          "total": 166,
+          "new": 80,
+          "returning": 90,
+          "returningPct": 0.5421686746987951
         },
         "solver": {
-          "starts": 455,
-          "completes": 453,
+          "starts": 555,
+          "completes": 547,
           "fails": 0,
-          "completePct": 0.9956043956043956,
-          "humanStarts": 288,
-          "humanCompletes": 287,
+          "completePct": 0.9855855855855856,
+          "humanStarts": 352,
+          "humanCompletes": 349,
           "humanFails": 0,
-          "humanCompletePct": 0.9965277777777778,
-          "macroCopies": 201
+          "humanCompletePct": 0.9914772727272727,
+          "macroCopies": 239
         },
         "batch": {
-          "starts": 50,
-          "completes": 45,
+          "starts": 55,
+          "completes": 50,
           "fails": 5,
           "cancelled": 0,
-          "completePct": 0.9
+          "completePct": 0.9090909090909091
         },
         "bom": {
-          "calculates": 6,
+          "calculates": 4,
           "sentToBatch": 0,
           "handoffPct": 0
         },
         "infra": {
-          "sabUnavailable": 6,
+          "sabUnavailable": 7,
           "wasmLoadFailed": 0
         },
         "api": {
-          "universalisCalls": 2242,
+          "universalisCalls": 2328,
           "universalisRealFails": 0,
           "universalisNoListing": 0,
           "universalisOtherFails": 0
         },
         "adoption": {
-          "batchStarts": 50,
-          "crossServerBatches": 47,
+          "batchStarts": 55,
+          "crossServerBatches": 53,
           "meldAdvisorRuns": 57,
           "meldApplies": 0
         }
@@ -61,67 +61,78 @@
           "path": "/simulator",
           "title": "製作模擬",
           "family": "craft",
-          "views": 262,
-          "users": 105,
-          "sessions": 214,
-          "engagement": 0.6728971962616822,
-          "bounce": 0.32710280373831774,
-          "avgSession": 0.037383177570093455
+          "views": 287,
+          "users": 110,
+          "sessions": 230,
+          "engagement": 0.6608695652173913,
+          "bounce": 0.3391304347826087,
+          "avgSession": 0.034782608695652174
         },
         {
           "path": "/batch",
           "title": "批量製作",
           "family": "craft",
-          "views": 102,
+          "views": 107,
           "users": 37,
-          "sessions": 78,
-          "engagement": 0.5256410256410257,
-          "bounce": 0.47435897435897434,
-          "avgSession": 4.230769230769231
+          "sessions": 75,
+          "engagement": 0.5333333333333333,
+          "bounce": 0.4666666666666667,
+          "avgSession": 5.746666666666667
         },
         {
           "path": "/",
           "title": "吐司工坊",
           "family": "core",
-          "views": 85,
-          "users": 48,
-          "sessions": 68,
-          "engagement": 0.8088235294117647,
-          "bounce": 0.19117647058823528,
-          "avgSession": 1.9411764705882353
+          "views": 89,
+          "users": 51,
+          "sessions": 72,
+          "engagement": 0.75,
+          "bounce": 0.25,
+          "avgSession": 1.5833333333333333
         },
         {
           "path": "/gearset",
           "title": "配裝管理",
           "family": "craft",
-          "views": 70,
-          "users": 37,
-          "sessions": 50,
-          "engagement": 0.98,
-          "bounce": 0.02,
-          "avgSession": 6.16
+          "views": 64,
+          "users": 35,
+          "sessions": 46,
+          "engagement": 1,
+          "bounce": 0,
+          "avgSession": 6.869565217391305
         },
         {
           "path": "/timer",
           "title": "採集計時器",
           "family": "gather",
-          "views": 45,
-          "users": 8,
+          "views": 43,
+          "users": 9,
           "sessions": 38,
-          "engagement": 1,
-          "bounce": 0,
+          "engagement": 0.9736842105263158,
+          "bounce": 0.02631578947368421,
           "avgSession": 0.5263157894736842
         },
         {
           "path": "/bom",
           "title": "購物清單",
           "family": "craft",
-          "views": 34,
-          "users": 21,
-          "sessions": 31,
-          "engagement": 0.6451612903225806,
-          "bounce": 0.3548387096774194,
-          "avgSession": 2.4838709677419355
+          "views": 30,
+          "users": 18,
+          "sessions": 25,
+          "engagement": 0.6,
+          "bounce": 0.4,
+          "avgSession": 3.08
+        },
+        {
+          "path": "/settings",
+          "title": "設定",
+          "family": "meta",
+          "views": 7,
+          "users": 7,
+          "sessions": 7,
+          "engagement": 0.8571428571428571,
+          "bounce": 0.14285714285714285,
+          "avgSession": 28.285714285714285
         },
         {
           "path": "/changelog",
@@ -135,96 +146,85 @@
           "avgSession": 10
         },
         {
-          "path": "/settings",
-          "title": "設定",
-          "family": "meta",
-          "views": 6,
-          "users": 6,
-          "sessions": 6,
-          "engagement": 1,
-          "bounce": 0,
-          "avgSession": 11.333333333333334
-        },
-        {
           "path": "/company-craft",
           "title": "部隊工坊",
           "family": "company",
-          "views": 3,
-          "users": 3,
-          "sessions": 3,
-          "engagement": 1,
-          "bounce": 0,
-          "avgSession": 0.3333333333333333
+          "views": 5,
+          "users": 5,
+          "sessions": 5,
+          "engagement": 0.8,
+          "bounce": 0.2,
+          "avgSession": 1.8
         },
         {
           "path": "/ff14-craft-helper/",
           "title": "吐司工坊 - FFXIV 製作助手｜製作模擬器與批量製作工具",
           "family": "meta",
           "views": 0,
-          "users": 159,
-          "sessions": 403,
-          "engagement": 0.6029776674937966,
-          "bounce": 0.3970223325062035,
-          "avgSession": 39.64267990074442
+          "users": 166,
+          "sessions": 413,
+          "engagement": 0.5907990314769975,
+          "bounce": 0.4092009685230024,
+          "avgSession": 45.1138014527845
         }
       ],
       "solverFunnel": [
         {
           "step": "solver_start",
-          "count": 455,
+          "count": 555,
           "tone": "neutral"
         },
         {
           "step": "solver_complete",
-          "count": 453,
+          "count": 547,
           "tone": "success"
         },
         {
           "step": "solver_macro_copy",
-          "count": 201,
+          "count": 239,
           "tone": "success"
         }
       ],
       "batchFunnel": [
         {
           "step": "batch_add",
-          "count": 101,
+          "count": 109,
           "tone": "neutral"
         },
         {
           "step": "batch_start",
-          "count": 50,
+          "count": 55,
           "tone": "neutral"
         },
         {
           "step": "batch_complete",
-          "count": 45,
+          "count": 50,
           "tone": "success"
         }
       ],
       "simulatorFunnel": {
         "entry": {
           "label": "/simulator page_view",
-          "count": 262,
-          "users": 105
+          "count": 287,
+          "users": 110
         },
         "macroCopy": {
           "label": "solver_macro_copy",
-          "count": 201,
-          "users": 36
+          "count": 239,
+          "users": 42
         },
         "globalContext": [
           {
             "label": "recipe_select (any page)",
-            "count": 263
+            "count": 351
           },
           {
             "label": "solver_start (any page)",
-            "count": 455
+            "count": 555
           },
           {
             "label": "solver_complete (any page)",
-            "count": 453
+            "count": 547
           }
         ]
       },
@@ -248,31 +248,31 @@
       "vitals": [
         {
           "metric": "INP",
-          "good": 152,
-          "ni": 14,
-          "poor": 3
+          "good": 172,
+          "ni": 12,
+          "poor": 4
         },
         {
           "metric": "TTFB",
-          "good": 341,
-          "ni": 21,
-          "poor": 2
+          "good": 352,
+          "ni": 18,
+          "poor": 1
         },
         {
           "metric": "CLS",
-          "good": 161,
-          "ni": 21,
-          "poor": 22
+          "good": 174,
+          "ni": 19,
+          "poor": 18
         },
         {
           "metric": "FCP",
-          "good": 184,
-          "ni": 11,
+          "good": 193,
+          "ni": 10,
           "poor": 2
         },
         {
           "metric": "LCP",
-          "good": 176,
+          "good": 182,
           "ni": 3,
           "poor": 2
         }
@@ -281,15 +281,15 @@
         {
           "name": "Batch prep → Optimize",
           "label": "batch_add_recipe → batch_opt_start",
-          "from": 101,
-          "to": 50,
-          "flag": "warn",
-          "note": "轉換待觀察"
+          "from": 109,
+          "to": 55,
+          "flag": "ok",
+          "note": "轉換健康"
         },
         {
           "name": "BOM → Consumed",
           "label": "bom_calculate → (any consume)",
-          "from": 6,
+          "from": 4,
           "to": 0,
           "flag": "danger",
           "note": "轉換偏低"
@@ -298,37 +298,37 @@
       "marketRegion": [
         {
           "event": "solver_start",
-          "notset": 7,
+          "notset": 43,
           "unset": 0,
-          "cht": 369,
+          "cht": 433,
           "intl": 79
         },
         {
           "event": "solver_complete",
-          "notset": 7,
+          "notset": 38,
           "unset": 0,
-          "cht": 367,
+          "cht": 430,
           "intl": 79
         },
         {
           "event": "solver_macro_copy",
-          "notset": 7,
+          "notset": 4,
           "unset": 0,
-          "cht": 184,
+          "cht": 225,
           "intl": 10
         },
         {
           "event": "batch_optimization_start",
-          "notset": 1,
+          "notset": 5,
           "unset": 0,
-          "cht": 49,
+          "cht": 50,
           "intl": 0
         },
         {
           "event": "batch_optimization_complete",
-          "notset": 1,
+          "notset": 5,
           "unset": 0,
-          "cht": 44,
+          "cht": 45,
           "intl": 0
         },
         {
@@ -336,32 +336,32 @@
           "notset": 0,
           "unset": 0,
           "cht": 1,
-          "intl": 5
+          "intl": 3
         }
       ],
       "gearBucketBreakdown": [
         {
           "bucket": "entry",
-          "starts": 27,
-          "completes": 27,
+          "starts": 23,
+          "completes": 23,
           "fails": 0,
           "completeRate": 1,
           "failRate": 0
         },
         {
           "bucket": "mid",
-          "starts": 96,
-          "completes": 95,
+          "starts": 125,
+          "completes": 124,
           "fails": 0,
-          "completeRate": 0.9895833333333334,
+          "completeRate": 0.992,
           "failRate": 0
         },
         {
           "bucket": "bis",
-          "starts": 165,
-          "completes": 165,
+          "starts": 204,
+          "completes": 202,
           "fails": 0,
-          "completeRate": 1,
+          "completeRate": 0.9901960784313726,
           "failRate": 0
         }
       ],
@@ -370,22 +370,15 @@
           "type": "single_recipe_in_batch",
           "label": "批量頁只放單一配方",
           "gloss": "Used the batch optimizer for a single recipe — the simulator fits better.",
-          "eventCount": 6,
-          "affectedUsers": 3
+          "eventCount": 7,
+          "affectedUsers": 4
         },
         {
           "type": "large_queue_in_simulator",
           "label": "模擬器塞入大量佇列",
           "gloss": "Queued many recipes in the single-recipe simulator — batch crafting is the intended tool.",
-          "eventCount": 3,
-          "affectedUsers": 3
-        },
-        {
-          "type": "bom_without_quantity",
-          "label": "BOM 未填數量",
-          "gloss": "Opened the bill of materials without a target quantity, so totals stayed empty.",
-          "eventCount": 1,
-          "affectedUsers": 1
+          "eventCount": 5,
+          "affectedUsers": 5
         }
       ],
       "taxonomy": {
@@ -472,14 +465,18 @@
           },
           {
             "rlv": 418,
-            "events": 4
+            "events": 2
           },
           {
             "rlv": 430,
-            "events": 15
+            "events": 10
           },
           {
             "rlv": 440,
+            "events": 2
+          },
+          {
+            "rlv": 512,
             "events": 2
           },
           {
@@ -488,15 +485,15 @@
           },
           {
             "rlv": 517,
-            "events": 7
+            "events": 8
           },
           {
             "rlv": 520,
-            "events": 5
+            "events": 4
           },
           {
             "rlv": 525,
-            "events": 4
+            "events": 3
           },
           {
             "rlv": 535,
@@ -504,7 +501,7 @@
           },
           {
             "rlv": 540,
-            "events": 12
+            "events": 8
           },
           {
             "rlv": 545,
@@ -527,10 +524,6 @@
             "events": 6
           },
           {
-            "rlv": 650,
-            "events": 1
-          },
-          {
             "rlv": 653,
             "events": 4
           },
@@ -540,7 +533,7 @@
           },
           {
             "rlv": 660,
-            "events": 4
+            "events": 3
           },
           {
             "rlv": 665,
@@ -552,11 +545,11 @@
           },
           {
             "rlv": 680,
-            "events": 2
+            "events": 21
           },
           {
             "rlv": 690,
-            "events": 45
+            "events": 57
           },
           {
             "rlv": 700,
@@ -564,15 +557,35 @@
           },
           {
             "rlv": 701,
-            "events": 2
+            "events": 6
+          },
+          {
+            "rlv": 702,
+            "events": 1
+          },
+          {
+            "rlv": 703,
+            "events": 1
+          },
+          {
+            "rlv": 704,
+            "events": 5
+          },
+          {
+            "rlv": 705,
+            "events": 4
+          },
+          {
+            "rlv": 706,
+            "events": 3
           },
           {
             "rlv": 710,
-            "events": 10
+            "events": 12
           },
           {
             "rlv": 720,
-            "events": 6
+            "events": 23
           },
           {
             "rlv": 723,
@@ -580,7 +593,19 @@
           },
           {
             "rlv": 740,
-            "events": 9
+            "events": 35
+          },
+          {
+            "rlv": 742,
+            "events": 1
+          },
+          {
+            "rlv": 743,
+            "events": 4
+          },
+          {
+            "rlv": 746,
+            "events": 1
           },
           {
             "rlv": 750,
@@ -595,73 +620,73 @@
           {
             "isExpert": false,
             "isCollectable": false,
-            "starts": 177,
-            "completes": 176,
-            "macroCopies": 127,
-            "completeRate": 0.9943502824858758,
-            "macroCopyRate": 0.7215909090909091
+            "starts": 222,
+            "completes": 219,
+            "macroCopies": 141,
+            "completeRate": 0.9864864864864865,
+            "macroCopyRate": 0.6438356164383562
           },
           {
             "isExpert": false,
             "isCollectable": true,
-            "starts": 97,
-            "completes": 97,
-            "macroCopies": 65,
+            "starts": 100,
+            "completes": 100,
+            "macroCopies": 71,
             "completeRate": 1,
-            "macroCopyRate": 0.6701030927835051
+            "macroCopyRate": 0.71
           },
           {
             "isExpert": true,
             "isCollectable": false,
-            "starts": 6,
-            "completes": 6,
-            "macroCopies": 0,
+            "starts": 13,
+            "completes": 13,
+            "macroCopies": 5,
             "completeRate": 1,
-            "macroCopyRate": 0
+            "macroCopyRate": 0.38461538461538464
           },
           {
             "isExpert": true,
             "isCollectable": true,
-            "starts": 8,
-            "completes": 8,
-            "macroCopies": 9,
+            "starts": 17,
+            "completes": 17,
+            "macroCopies": 22,
             "completeRate": 1,
-            "macroCopyRate": 1.125
+            "macroCopyRate": 1.2941176470588236
           }
         ],
         "craftKindBreakdown": [
           {
             "kind": "normal",
-            "starts": 204,
-            "completes": 203,
-            "macroCopies": 137,
-            "completeRate": 0.9950980392156863,
-            "macroCopyRate": 0.6748768472906403
+            "starts": 235,
+            "completes": 232,
+            "macroCopies": 156,
+            "completeRate": 0.9872340425531915,
+            "macroCopyRate": 0.6724137931034483
           },
           {
             "kind": "quick",
-            "starts": 70,
-            "completes": 70,
-            "macroCopies": 55,
+            "starts": 87,
+            "completes": 87,
+            "macroCopies": 56,
             "completeRate": 1,
-            "macroCopyRate": 0.7857142857142857
+            "macroCopyRate": 0.6436781609195402
           },
           {
             "kind": "expert",
-            "starts": 14,
-            "completes": 14,
-            "macroCopies": 9,
+            "starts": 30,
+            "completes": 30,
+            "macroCopies": 27,
             "completeRate": 1,
-            "macroCopyRate": 0.6428571428571429
+            "macroCopyRate": 0.9
           }
         ]
       },
       "byRegion": {
         "solver": {
           "cht": {
-            "value": 369,
-            "secondary": "367 完成",
-            "sparkPct": 0.994579945799458
+            "value": 433,
+            "secondary": "430 完成",
+            "sparkPct": 0.9930715935334873
           },
           "intl": {
             "value": 79,
@@ -669,24 +694,24 @@
             "sparkPct": 1
           },
           "unset": {
-            "value": 7,
-            "secondary": "7 完成",
-            "sparkPct": 1
+            "value": 43,
+            "secondary": "38 完成",
+            "sparkPct": 0.8837209302325582
           }
         },
         "batch": {
           "cht": {
-            "value": 49,
-            "secondary": "44 完成",
-            "sparkPct": 0.8979591836734694
+            "value": 50,
+            "secondary": "45 完成",
+            "sparkPct": 0.9
           },
           "intl": {
             "value": 0,
             "secondary": "0 完成"
           },
           "unset": {
-            "value": 1,
-            "secondary": "1 完成",
+            "value": 5,
+            "secondary": "5 完成",
             "sparkPct": 1
           }
         },
@@ -697,7 +722,7 @@
             "sparkPct": 0
           },
           "intl": {
-            "value": 5,
+            "value": 3,
             "secondary": "0 → 批次",
             "sparkPct": 0
           },
@@ -708,8 +733,8 @@
         },
         "infra": {
           "cht": {
-            "value": 6,
-            "secondary": "SAB 6 · WASM 0",
+            "value": 7,
+            "secondary": "SAB 7 · WASM 0",
             "tone": "danger"
           },
           "intl": {
@@ -942,22 +967,29 @@
         },
         {
           "rlv": 418,
-          "selectCount": 4,
-          "simulatorCount": 11,
+          "selectCount": 2,
+          "simulatorCount": 10,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 430,
-          "selectCount": 15,
-          "simulatorCount": 14,
+          "selectCount": 10,
+          "simulatorCount": 11,
           "batchTargetCount": 0,
-          "bomTargetCount": 1
+          "bomTargetCount": 0
         },
         {
           "rlv": 440,
           "selectCount": 2,
           "simulatorCount": 2,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 512,
+          "selectCount": 2,
+          "simulatorCount": 3,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
@@ -970,22 +1002,22 @@
         },
         {
           "rlv": 517,
-          "selectCount": 7,
-          "simulatorCount": 10,
+          "selectCount": 8,
+          "simulatorCount": 11,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 520,
-          "selectCount": 5,
+          "selectCount": 4,
           "simulatorCount": 3,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 525,
-          "selectCount": 4,
-          "simulatorCount": 7,
+          "selectCount": 3,
+          "simulatorCount": 6,
           "batchTargetCount": 1,
           "bomTargetCount": 0
         },
@@ -1005,9 +1037,9 @@
         },
         {
           "rlv": 540,
-          "selectCount": 12,
-          "simulatorCount": 6,
-          "batchTargetCount": 2,
+          "selectCount": 8,
+          "simulatorCount": 4,
+          "batchTargetCount": 3,
           "bomTargetCount": 0
         },
         {
@@ -1018,10 +1050,17 @@
           "bomTargetCount": 0
         },
         {
+          "rlv": 550,
+          "selectCount": 0,
+          "simulatorCount": 0,
+          "batchTargetCount": 1,
+          "bomTargetCount": 0
+        },
+        {
           "rlv": 555,
           "selectCount": 8,
           "simulatorCount": 11,
-          "batchTargetCount": 5,
+          "batchTargetCount": 4,
           "bomTargetCount": 0
         },
         {
@@ -1053,13 +1092,6 @@
           "bomTargetCount": 0
         },
         {
-          "rlv": 650,
-          "selectCount": 1,
-          "simulatorCount": 1,
-          "batchTargetCount": 0,
-          "bomTargetCount": 0
-        },
-        {
           "rlv": 653,
           "selectCount": 4,
           "simulatorCount": 3,
@@ -1069,14 +1101,14 @@
         {
           "rlv": 656,
           "selectCount": 2,
-          "simulatorCount": 2,
+          "simulatorCount": 3,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 660,
-          "selectCount": 4,
-          "simulatorCount": 2,
+          "selectCount": 3,
+          "simulatorCount": 3,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
@@ -1096,9 +1128,9 @@
         },
         {
           "rlv": 680,
-          "selectCount": 2,
-          "simulatorCount": 2,
-          "batchTargetCount": 7,
+          "selectCount": 21,
+          "simulatorCount": 14,
+          "batchTargetCount": 6,
           "bomTargetCount": 0
         },
         {
@@ -1110,9 +1142,9 @@
         },
         {
           "rlv": 690,
-          "selectCount": 45,
-          "simulatorCount": 31,
-          "batchTargetCount": 27,
+          "selectCount": 57,
+          "simulatorCount": 41,
+          "batchTargetCount": 28,
           "bomTargetCount": 0
         },
         {
@@ -1124,23 +1156,58 @@
         },
         {
           "rlv": 701,
-          "selectCount": 2,
-          "simulatorCount": 2,
-          "batchTargetCount": 0,
-          "bomTargetCount": 0
-        },
-        {
-          "rlv": 710,
-          "selectCount": 10,
+          "selectCount": 6,
           "simulatorCount": 7,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
+          "rlv": 702,
+          "selectCount": 1,
+          "simulatorCount": 1,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 703,
+          "selectCount": 1,
+          "simulatorCount": 1,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 704,
+          "selectCount": 5,
+          "simulatorCount": 2,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 705,
+          "selectCount": 4,
+          "simulatorCount": 1,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 706,
+          "selectCount": 3,
+          "simulatorCount": 1,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 710,
+          "selectCount": 12,
+          "simulatorCount": 10,
+          "batchTargetCount": 1,
+          "bomTargetCount": 0
+        },
+        {
           "rlv": 720,
-          "selectCount": 6,
-          "simulatorCount": 4,
-          "batchTargetCount": 7,
+          "selectCount": 23,
+          "simulatorCount": 8,
+          "batchTargetCount": 3,
           "bomTargetCount": 0
         },
         {
@@ -1152,8 +1219,29 @@
         },
         {
           "rlv": 740,
-          "selectCount": 9,
-          "simulatorCount": 17,
+          "selectCount": 35,
+          "simulatorCount": 36,
+          "batchTargetCount": 10,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 742,
+          "selectCount": 1,
+          "simulatorCount": 1,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 743,
+          "selectCount": 4,
+          "simulatorCount": 4,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 746,
+          "selectCount": 1,
+          "simulatorCount": 2,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
@@ -1169,7 +1257,7 @@
           "selectCount": 28,
           "simulatorCount": 28,
           "batchTargetCount": 0,
-          "bomTargetCount": 11
+          "bomTargetCount": 0
         }
       ],
       "toolUsageNoRecipeCount": 0
@@ -1177,36 +1265,36 @@
     "14d": {
       "window": {
         "days": 14,
-        "startDate": "2026-12-11",
-        "endDate": "2026-12-25"
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-26"
       },
       "glance": {
         "activeUsers": {
-          "total": 309,
-          "new": 174,
-          "returning": 149,
-          "returningPct": 0.48220064724919093
+          "total": 311,
+          "new": 172,
+          "returning": 150,
+          "returningPct": 0.48231511254019294
         },
         "solver": {
-          "starts": 1044,
-          "completes": 1034,
-          "fails": 5,
-          "completePct": 0.9904214559386973,
-          "humanStarts": 681,
-          "humanCompletes": 674,
-          "humanFails": 5,
-          "humanCompletePct": 0.9897209985315712,
-          "macroCopies": 599
+          "starts": 1122,
+          "completes": 1108,
+          "fails": 3,
+          "completePct": 0.9875222816399287,
+          "humanStarts": 716,
+          "humanCompletes": 709,
+          "humanFails": 3,
+          "humanCompletePct": 0.9902234636871509,
+          "macroCopies": 602
         },
         "batch": {
-          "starts": 91,
-          "completes": 85,
+          "starts": 95,
+          "completes": 90,
           "fails": 5,
           "cancelled": 0,
-          "completePct": 0.9340659340659341
+          "completePct": 0.9473684210526315
         },
         "bom": {
-          "calculates": 27,
+          "calculates": 22,
           "sentToBatch": 0,
           "handoffPct": 0
         },
@@ -1215,14 +1303,14 @@
           "wasmLoadFailed": 0
         },
         "api": {
-          "universalisCalls": 5589,
-          "universalisRealFails": 46,
+          "universalisCalls": 5527,
+          "universalisRealFails": 20,
           "universalisNoListing": 15,
           "universalisOtherFails": 0
         },
         "adoption": {
-          "batchStarts": 91,
-          "crossServerBatches": 86,
+          "batchStarts": 95,
+          "crossServerBatches": 90,
           "meldAdvisorRuns": 81,
           "meldApplies": 0
         }
@@ -1232,78 +1320,78 @@
           "path": "/simulator",
           "title": "製作模擬",
           "family": "craft",
-          "views": 556,
-          "users": 208,
-          "sessions": 467,
-          "engagement": 0.6573875802997858,
-          "bounce": 0.3426124197002141,
-          "avgSession": 0.02569593147751606
+          "views": 559,
+          "users": 207,
+          "sessions": 465,
+          "engagement": 0.6645161290322581,
+          "bounce": 0.33548387096774196,
+          "avgSession": 0.023655913978494623
         },
         {
           "path": "/batch",
           "title": "批量製作",
           "family": "craft",
-          "views": 224,
-          "users": 75,
-          "sessions": 174,
-          "engagement": 0.632183908045977,
-          "bounce": 0.367816091954023,
-          "avgSession": 3.7241379310344827
+          "views": 229,
+          "users": 76,
+          "sessions": 171,
+          "engagement": 0.6257309941520468,
+          "bounce": 0.3742690058479532,
+          "avgSession": 4.280701754385965
         },
         {
           "path": "/",
           "title": "吐司工坊",
           "family": "core",
           "views": 194,
-          "users": 105,
-          "sessions": 164,
-          "engagement": 0.7804878048780488,
-          "bounce": 0.21951219512195122,
-          "avgSession": 1.920731707317073
+          "users": 102,
+          "sessions": 163,
+          "engagement": 0.7668711656441718,
+          "bounce": 0.2331288343558282,
+          "avgSession": 1.9263803680981595
         },
         {
           "path": "/gearset",
           "title": "配裝管理",
           "family": "craft",
-          "views": 171,
+          "views": 169,
           "users": 76,
-          "sessions": 121,
-          "engagement": 0.9586776859504132,
-          "bounce": 0.04132231404958678,
-          "avgSession": 5.181818181818182
+          "sessions": 118,
+          "engagement": 0.9576271186440678,
+          "bounce": 0.0423728813559322,
+          "avgSession": 5.5423728813559325
         },
         {
           "path": "/bom",
           "title": "購物清單",
           "family": "craft",
-          "views": 98,
-          "users": 35,
-          "sessions": 68,
-          "engagement": 0.6470588235294118,
-          "bounce": 0.35294117647058826,
-          "avgSession": 12.455882352941176
+          "views": 91,
+          "users": 34,
+          "sessions": 67,
+          "engagement": 0.6417910447761194,
+          "bounce": 0.3582089552238806,
+          "avgSession": 5.925373134328358
         },
         {
           "path": "/timer",
           "title": "採集計時器",
           "family": "gather",
-          "views": 90,
-          "users": 12,
-          "sessions": 77,
-          "engagement": 0.987012987012987,
-          "bounce": 0.012987012987012988,
-          "avgSession": 0.5974025974025974
+          "views": 87,
+          "users": 11,
+          "sessions": 76,
+          "engagement": 0.9736842105263158,
+          "bounce": 0.02631578947368421,
+          "avgSession": 0.4342105263157895
         },
         {
           "path": "/company-craft",
           "title": "部隊工坊",
           "family": "company",
-          "views": 21,
+          "views": 19,
           "users": 14,
-          "sessions": 18,
-          "engagement": 0.7777777777777778,
-          "bounce": 0.2222222222222222,
-          "avgSession": 6.666666666666667
+          "sessions": 17,
+          "engagement": 0.7647058823529411,
+          "bounce": 0.23529411764705882,
+          "avgSession": 3.7058823529411766
         },
         {
           "path": "/changelog",
@@ -1320,91 +1408,86 @@
           "path": "/settings",
           "title": "設定",
           "family": "meta",
-          "views": 15,
+          "views": 14,
           "users": 11,
-          "sessions": 12,
-          "engagement": 1,
-          "bounce": 0,
-          "avgSession": 18.916666666666668
+          "sessions": 11,
+          "engagement": 0.9090909090909091,
+          "bounce": 0.09090909090909091,
+          "avgSession": 31.90909090909091
         },
         {
           "path": "/ff14-craft-helper/",
           "title": "吐司工坊 - FFXIV 製作助手｜製作模擬器與批量製作工具",
           "family": "meta",
           "views": 0,
-          "users": 309,
-          "sessions": 873,
-          "engagement": 0.5945017182130584,
-          "bounce": 0.4054982817869416,
-          "avgSession": 34.603665521191296
+          "users": 311,
+          "sessions": 868,
+          "engagement": 0.5944700460829493,
+          "bounce": 0.4055299539170507,
+          "avgSession": 35.47235023041475
         }
       ],
       "solverFunnel": [
         {
           "step": "solver_start",
-          "count": 1044,
+          "count": 1122,
           "tone": "neutral"
         },
         {
           "step": "solver_complete",
-          "count": 1034,
+          "count": 1108,
           "tone": "success"
         },
         {
           "step": "solver_macro_copy",
-          "count": 599,
+          "count": 602,
           "tone": "success"
         }
       ],
       "batchFunnel": [
         {
           "step": "batch_add",
-          "count": 526,
+          "count": 437,
           "tone": "neutral"
         },
         {
           "step": "batch_start",
-          "count": 91,
+          "count": 95,
           "tone": "neutral"
         },
         {
           "step": "batch_complete",
-          "count": 85,
+          "count": 90,
           "tone": "success"
         }
       ],
       "simulatorFunnel": {
         "entry": {
           "label": "/simulator page_view",
-          "count": 556,
-          "users": 208
+          "count": 559,
+          "users": 207
         },
         "macroCopy": {
           "label": "solver_macro_copy",
-          "count": 599,
-          "users": 61
+          "count": 602,
+          "users": 63
         },
         "globalContext": [
           {
             "label": "recipe_select (any page)",
-            "count": 678
+            "count": 738
           },
           {
             "label": "solver_start (any page)",
-            "count": 1044
+            "count": 1122
           },
           {
             "label": "solver_complete (any page)",
-            "count": 1034
+            "count": 1108
           }
         ]
       },
       "failures": [
-        {
-          "event": "solver",
-          "reason": "找不到可行的製作方案，請確認裝備數值與配方是否正確",
-          "count": 5
-        },
         {
           "event": "batch",
           "reason": "Universalis: 尚未選擇市場伺服器",
@@ -1419,53 +1502,58 @@
               "count": 1
             }
           ]
+        },
+        {
+          "event": "solver",
+          "reason": "找不到可行的製作方案，請確認裝備數值與配方是否正確",
+          "count": 3
         }
       ],
       "vitals": [
         {
           "metric": "INP",
-          "good": 338,
-          "ni": 44,
-          "poor": 20
+          "good": 347,
+          "ni": 41,
+          "poor": 18
         },
         {
           "metric": "TTFB",
-          "good": 719,
-          "ni": 45,
-          "poor": 10
+          "good": 717,
+          "ni": 43,
+          "poor": 8
         },
         {
           "metric": "CLS",
-          "good": 360,
-          "ni": 31,
-          "poor": 41
+          "good": 365,
+          "ni": 29,
+          "poor": 40
         },
         {
           "metric": "FCP",
-          "good": 398,
-          "ni": 26,
-          "poor": 9
+          "good": 401,
+          "ni": 25,
+          "poor": 7
         },
         {
           "metric": "LCP",
-          "good": 377,
-          "ni": 18,
-          "poor": 5
+          "good": 378,
+          "ni": 17,
+          "poor": 4
         }
       ],
       "q4Funnels": [
         {
           "name": "Batch prep → Optimize",
           "label": "batch_add_recipe → batch_opt_start",
-          "from": 526,
-          "to": 91,
+          "from": 437,
+          "to": 95,
           "flag": "danger",
           "note": "轉換偏低"
         },
         {
           "name": "BOM → Consumed",
           "label": "bom_calculate → (any consume)",
-          "from": 27,
+          "from": 22,
           "to": 0,
           "flag": "danger",
           "note": "轉換偏低"
@@ -1474,70 +1562,70 @@
       "marketRegion": [
         {
           "event": "solver_start",
-          "notset": 7,
+          "notset": 43,
           "unset": 0,
-          "cht": 868,
-          "intl": 169
+          "cht": 911,
+          "intl": 168
         },
         {
           "event": "solver_complete",
-          "notset": 7,
+          "notset": 38,
           "unset": 0,
-          "cht": 858,
-          "intl": 169
+          "cht": 902,
+          "intl": 168
         },
         {
           "event": "solver_macro_copy",
-          "notset": 7,
+          "notset": 4,
           "unset": 0,
-          "cht": 565,
-          "intl": 27
+          "cht": 574,
+          "intl": 24
         },
         {
           "event": "batch_optimization_start",
-          "notset": 1,
+          "notset": 5,
           "unset": 0,
-          "cht": 78,
-          "intl": 12
+          "cht": 82,
+          "intl": 8
         },
         {
           "event": "batch_optimization_complete",
-          "notset": 1,
+          "notset": 5,
           "unset": 0,
-          "cht": 72,
-          "intl": 12
+          "cht": 77,
+          "intl": 8
         },
         {
           "event": "bom_calculate",
           "notset": 0,
           "unset": 0,
-          "cht": 7,
-          "intl": 20
+          "cht": 6,
+          "intl": 16
         }
       ],
       "gearBucketBreakdown": [
         {
           "bucket": "entry",
-          "starts": 86,
-          "completes": 81,
-          "fails": 5,
-          "completeRate": 0.9418604651162791,
-          "failRate": 0.05813953488372093
+          "starts": 74,
+          "completes": 71,
+          "fails": 3,
+          "completeRate": 0.9594594594594594,
+          "failRate": 0.04054054054054054
         },
         {
           "bucket": "mid",
-          "starts": 269,
-          "completes": 268,
+          "starts": 281,
+          "completes": 280,
           "fails": 0,
-          "completeRate": 0.9962825278810409,
+          "completeRate": 0.99644128113879,
           "failRate": 0
         },
         {
           "bucket": "bis",
-          "starts": 326,
-          "completes": 325,
+          "starts": 361,
+          "completes": 358,
           "fails": 0,
-          "completeRate": 0.9969325153374233,
+          "completeRate": 0.9916897506925207,
           "failRate": 0
         }
       ],
@@ -1553,8 +1641,8 @@
           "type": "large_queue_in_simulator",
           "label": "模擬器塞入大量佇列",
           "gloss": "Queued many recipes in the single-recipe simulator — batch crafting is the intended tool.",
-          "eventCount": 8,
-          "affectedUsers": 6
+          "eventCount": 11,
+          "affectedUsers": 9
         },
         {
           "type": "bom_without_quantity",
@@ -1569,7 +1657,7 @@
           {
             "api": "universalis",
             "status": 0,
-            "count": 46
+            "count": 20
           },
           {
             "api": "universalis",
@@ -1580,21 +1668,9 @@
         "topEndpoints": [
           {
             "api": "universalis",
-            "endpoint": "巴哈姆特/14,27836,27835",
-            "status": 0,
-            "count": 6
-          },
-          {
-            "api": "universalis",
             "endpoint": "迦樓羅/48254",
             "status": 404,
             "count": 6
-          },
-          {
-            "api": "universalis",
-            "endpoint": "巴哈姆特/14,27835,27836",
-            "status": 0,
-            "count": 3
           },
           {
             "api": "universalis",
@@ -1613,6 +1689,18 @@
             "endpoint": "迦樓羅/48547",
             "status": 404,
             "count": 2
+          },
+          {
+            "api": "universalis",
+            "endpoint": "巴哈姆特/14,27835,27836",
+            "status": 0,
+            "count": 1
+          },
+          {
+            "api": "universalis",
+            "endpoint": "巴哈姆特/14,27836,27835",
+            "status": 0,
+            "count": 1
           },
           {
             "api": "universalis",
@@ -1667,20 +1755,12 @@
             "events": 1
           },
           {
-            "rlv": 55,
-            "events": 1
-          },
-          {
             "rlv": 100,
-            "events": 8
+            "events": 3
           },
           {
             "rlv": 130,
             "events": 1
-          },
-          {
-            "rlv": 133,
-            "events": 2
           },
           {
             "rlv": 148,
@@ -1696,7 +1776,7 @@
           },
           {
             "rlv": 255,
-            "events": 8
+            "events": 6
           },
           {
             "rlv": 265,
@@ -1716,10 +1796,6 @@
           },
           {
             "rlv": 285,
-            "events": 4
-          },
-          {
-            "rlv": 288,
             "events": 1
           },
           {
@@ -1772,11 +1848,15 @@
           },
           {
             "rlv": 430,
-            "events": 28
+            "events": 26
           },
           {
             "rlv": 440,
             "events": 4
+          },
+          {
+            "rlv": 512,
+            "events": 2
           },
           {
             "rlv": 513,
@@ -1784,19 +1864,19 @@
           },
           {
             "rlv": 517,
-            "events": 9
+            "events": 10
           },
           {
             "rlv": 520,
-            "events": 7
+            "events": 8
           },
           {
             "rlv": 525,
-            "events": 7
+            "events": 6
           },
           {
             "rlv": 535,
-            "events": 8
+            "events": 6
           },
           {
             "rlv": 540,
@@ -1807,16 +1887,12 @@
             "events": 19
           },
           {
-            "rlv": 550,
-            "events": 1
-          },
-          {
             "rlv": 555,
             "events": 13
           },
           {
             "rlv": 560,
-            "events": 3
+            "events": 2
           },
           {
             "rlv": 570,
@@ -1848,15 +1924,15 @@
           },
           {
             "rlv": 656,
-            "events": 3
+            "events": 4
           },
           {
             "rlv": 660,
-            "events": 10
+            "events": 11
           },
           {
             "rlv": 665,
-            "events": 4
+            "events": 3
           },
           {
             "rlv": 670,
@@ -1868,7 +1944,7 @@
           },
           {
             "rlv": 680,
-            "events": 2
+            "events": 21
           },
           {
             "rlv": 685,
@@ -1876,7 +1952,7 @@
           },
           {
             "rlv": 690,
-            "events": 216
+            "events": 208
           },
           {
             "rlv": 700,
@@ -1884,27 +1960,35 @@
           },
           {
             "rlv": 701,
-            "events": 11
+            "events": 15
           },
           {
             "rlv": 702,
-            "events": 5
-          },
-          {
-            "rlv": 703,
             "events": 6
           },
           {
+            "rlv": 703,
+            "events": 7
+          },
+          {
             "rlv": 704,
-            "events": 2
+            "events": 7
+          },
+          {
+            "rlv": 705,
+            "events": 4
+          },
+          {
+            "rlv": 706,
+            "events": 3
           },
           {
             "rlv": 710,
-            "events": 14
+            "events": 16
           },
           {
             "rlv": 720,
-            "events": 17
+            "events": 34
           },
           {
             "rlv": 723,
@@ -1912,11 +1996,19 @@
           },
           {
             "rlv": 740,
-            "events": 21
+            "events": 43
+          },
+          {
+            "rlv": 742,
+            "events": 1
+          },
+          {
+            "rlv": 743,
+            "events": 4
           },
           {
             "rlv": 746,
-            "events": 1
+            "events": 2
           },
           {
             "rlv": 750,
@@ -1931,110 +2023,110 @@
           {
             "isExpert": false,
             "isCollectable": false,
-            "starts": 430,
-            "completes": 427,
-            "macroCopies": 359,
-            "completeRate": 0.9930232558139535,
-            "macroCopyRate": 0.8407494145199064
+            "starts": 461,
+            "completes": 458,
+            "macroCopies": 355,
+            "completeRate": 0.9934924078091106,
+            "macroCopyRate": 0.7751091703056768
           },
           {
             "isExpert": false,
             "isCollectable": true,
-            "starts": 220,
-            "completes": 216,
-            "macroCopies": 193,
-            "completeRate": 0.9818181818181818,
-            "macroCopyRate": 0.8935185185185185
+            "starts": 208,
+            "completes": 204,
+            "macroCopies": 182,
+            "completeRate": 0.9807692307692307,
+            "macroCopyRate": 0.8921568627450981
           },
           {
             "isExpert": true,
             "isCollectable": false,
-            "starts": 7,
-            "completes": 7,
-            "macroCopies": 2,
+            "starts": 14,
+            "completes": 14,
+            "macroCopies": 7,
             "completeRate": 1,
-            "macroCopyRate": 0.2857142857142857
+            "macroCopyRate": 0.5
           },
           {
             "isExpert": true,
             "isCollectable": true,
-            "starts": 24,
-            "completes": 24,
-            "macroCopies": 45,
+            "starts": 33,
+            "completes": 33,
+            "macroCopies": 58,
             "completeRate": 1,
-            "macroCopyRate": 1.875
+            "macroCopyRate": 1.7575757575757576
           }
         ],
         "craftKindBreakdown": [
           {
             "kind": "normal",
-            "starts": 537,
-            "completes": 530,
-            "macroCopies": 453,
-            "completeRate": 0.9869646182495344,
-            "macroCopyRate": 0.8547169811320755
+            "starts": 533,
+            "completes": 526,
+            "macroCopies": 429,
+            "completeRate": 0.9868667917448405,
+            "macroCopyRate": 0.8155893536121673
           },
           {
             "kind": "quick",
-            "starts": 113,
-            "completes": 113,
-            "macroCopies": 99,
+            "starts": 136,
+            "completes": 136,
+            "macroCopies": 108,
             "completeRate": 1,
-            "macroCopyRate": 0.8761061946902655
+            "macroCopyRate": 0.7941176470588235
           },
           {
             "kind": "expert",
-            "starts": 31,
-            "completes": 31,
-            "macroCopies": 47,
+            "starts": 47,
+            "completes": 47,
+            "macroCopies": 65,
             "completeRate": 1,
-            "macroCopyRate": 1.5161290322580645
+            "macroCopyRate": 1.3829787234042554
           }
         ]
       },
       "byRegion": {
         "solver": {
           "cht": {
-            "value": 868,
-            "secondary": "858 完成",
-            "sparkPct": 0.988479262672811
+            "value": 911,
+            "secondary": "902 完成",
+            "sparkPct": 0.9901207464324918
           },
           "intl": {
-            "value": 169,
-            "secondary": "169 完成",
+            "value": 168,
+            "secondary": "168 完成",
             "sparkPct": 1
           },
           "unset": {
-            "value": 7,
-            "secondary": "7 完成",
-            "sparkPct": 1
+            "value": 43,
+            "secondary": "38 完成",
+            "sparkPct": 0.8837209302325582
           }
         },
         "batch": {
           "cht": {
-            "value": 78,
-            "secondary": "72 完成",
-            "sparkPct": 0.9230769230769231
+            "value": 82,
+            "secondary": "77 完成",
+            "sparkPct": 0.9390243902439024
           },
           "intl": {
-            "value": 12,
-            "secondary": "12 完成",
+            "value": 8,
+            "secondary": "8 完成",
             "sparkPct": 1
           },
           "unset": {
-            "value": 1,
-            "secondary": "1 完成",
+            "value": 5,
+            "secondary": "5 完成",
             "sparkPct": 1
           }
         },
         "bom": {
           "cht": {
-            "value": 7,
+            "value": 6,
             "secondary": "0 → 批次",
             "sparkPct": 0
           },
           "intl": {
-            "value": 20,
+            "value": 16,
             "secondary": "0 → 批次",
             "sparkPct": 0
           },
@@ -2113,36 +2205,36 @@
           "rlv": 12,
           "selectCount": 0,
           "simulatorCount": 0,
-          "batchTargetCount": 21,
-          "bomTargetCount": 19
+          "batchTargetCount": 18,
+          "bomTargetCount": 16
         },
         {
           "rlv": 13,
           "selectCount": 0,
           "simulatorCount": 0,
-          "batchTargetCount": 21,
-          "bomTargetCount": 20
+          "batchTargetCount": 18,
+          "bomTargetCount": 17
         },
         {
           "rlv": 14,
           "selectCount": 15,
           "simulatorCount": 15,
-          "batchTargetCount": 29,
-          "bomTargetCount": 26
+          "batchTargetCount": 25,
+          "bomTargetCount": 22
         },
         {
           "rlv": 15,
           "selectCount": 0,
           "simulatorCount": 0,
-          "batchTargetCount": 34,
-          "bomTargetCount": 34
+          "batchTargetCount": 28,
+          "bomTargetCount": 28
         },
         {
           "rlv": 16,
           "selectCount": 0,
           "simulatorCount": 0,
-          "batchTargetCount": 29,
-          "bomTargetCount": 23
+          "batchTargetCount": 25,
+          "bomTargetCount": 20
         },
         {
           "rlv": 17,
@@ -2275,7 +2367,7 @@
           "selectCount": 0,
           "simulatorCount": 0,
           "batchTargetCount": 0,
-          "bomTargetCount": 2
+          "bomTargetCount": 1
         },
         {
           "rlv": 46,
@@ -2307,29 +2399,22 @@
         },
         {
           "rlv": 55,
-          "selectCount": 1,
+          "selectCount": 0,
           "simulatorCount": 0,
           "batchTargetCount": 3,
-          "bomTargetCount": 1
+          "bomTargetCount": 0
         },
         {
           "rlv": 70,
           "selectCount": 0,
           "simulatorCount": 0,
-          "batchTargetCount": 4,
+          "batchTargetCount": 3,
           "bomTargetCount": 4
         },
         {
-          "rlv": 90,
-          "selectCount": 0,
-          "simulatorCount": 0,
-          "batchTargetCount": 0,
-          "bomTargetCount": 1
-        },
-        {
           "rlv": 100,
-          "selectCount": 8,
-          "simulatorCount": 8,
+          "selectCount": 3,
+          "simulatorCount": 2,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
@@ -2342,8 +2427,8 @@
         },
         {
           "rlv": 133,
-          "selectCount": 2,
-          "simulatorCount": 1,
+          "selectCount": 0,
+          "simulatorCount": 0,
           "batchTargetCount": 2,
           "bomTargetCount": 0
         },
@@ -2373,7 +2458,7 @@
           "selectCount": 9,
           "simulatorCount": 10,
           "batchTargetCount": 0,
-          "bomTargetCount": 3
+          "bomTargetCount": 2
         },
         {
           "rlv": 160,
@@ -2398,8 +2483,8 @@
         },
         {
           "rlv": 255,
-          "selectCount": 8,
-          "simulatorCount": 4,
+          "selectCount": 6,
+          "simulatorCount": 3,
           "batchTargetCount": 0,
           "bomTargetCount": 1
         },
@@ -2436,17 +2521,10 @@
           "selectCount": 8,
           "simulatorCount": 4,
           "batchTargetCount": 1,
-          "bomTargetCount": 1
-        },
-        {
-          "rlv": 285,
-          "selectCount": 4,
-          "simulatorCount": 2,
-          "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
-          "rlv": 288,
+          "rlv": 285,
           "selectCount": 1,
           "simulatorCount": 1,
           "batchTargetCount": 0,
@@ -2538,10 +2616,10 @@
         },
         {
           "rlv": 430,
-          "selectCount": 28,
-          "simulatorCount": 25,
+          "selectCount": 26,
+          "simulatorCount": 22,
           "batchTargetCount": 14,
-          "bomTargetCount": 23
+          "bomTargetCount": 21
         },
         {
           "rlv": 440,
@@ -2558,6 +2636,13 @@
           "bomTargetCount": 1
         },
         {
+          "rlv": 512,
+          "selectCount": 2,
+          "simulatorCount": 3,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
           "rlv": 513,
           "selectCount": 2,
           "simulatorCount": 7,
@@ -2566,22 +2651,22 @@
         },
         {
           "rlv": 517,
-          "selectCount": 9,
-          "simulatorCount": 12,
+          "selectCount": 10,
+          "simulatorCount": 13,
           "batchTargetCount": 1,
           "bomTargetCount": 0
         },
         {
           "rlv": 520,
-          "selectCount": 7,
-          "simulatorCount": 5,
+          "selectCount": 8,
+          "simulatorCount": 6,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 525,
-          "selectCount": 7,
-          "simulatorCount": 13,
+          "selectCount": 6,
+          "simulatorCount": 9,
           "batchTargetCount": 1,
           "bomTargetCount": 0
         },
@@ -2589,13 +2674,13 @@
           "rlv": 530,
           "selectCount": 0,
           "simulatorCount": 0,
-          "batchTargetCount": 4,
+          "batchTargetCount": 5,
           "bomTargetCount": 0
         },
         {
           "rlv": 535,
-          "selectCount": 8,
-          "simulatorCount": 14,
+          "selectCount": 6,
+          "simulatorCount": 9,
           "batchTargetCount": 2,
           "bomTargetCount": 0
         },
@@ -2603,8 +2688,8 @@
           "rlv": 540,
           "selectCount": 13,
           "simulatorCount": 7,
-          "batchTargetCount": 68,
-          "bomTargetCount": 24
+          "batchTargetCount": 7,
+          "bomTargetCount": 4
         },
         {
           "rlv": 545,
@@ -2615,24 +2700,24 @@
         },
         {
           "rlv": 550,
-          "selectCount": 1,
-          "simulatorCount": 2,
-          "batchTargetCount": 0,
+          "selectCount": 0,
+          "simulatorCount": 0,
+          "batchTargetCount": 1,
           "bomTargetCount": 0
         },
         {
           "rlv": 555,
           "selectCount": 13,
           "simulatorCount": 13,
-          "batchTargetCount": 5,
+          "batchTargetCount": 6,
           "bomTargetCount": 0
         },
         {
           "rlv": 560,
-          "selectCount": 3,
-          "simulatorCount": 4,
-          "batchTargetCount": 21,
-          "bomTargetCount": 25
+          "selectCount": 2,
+          "simulatorCount": 3,
+          "batchTargetCount": 20,
+          "bomTargetCount": 23
         },
         {
           "rlv": 570,
@@ -2692,22 +2777,22 @@
         },
         {
           "rlv": 656,
-          "selectCount": 3,
-          "simulatorCount": 3,
+          "selectCount": 4,
+          "simulatorCount": 5,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 660,
-          "selectCount": 10,
-          "simulatorCount": 7,
+          "selectCount": 11,
+          "simulatorCount": 8,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 665,
-          "selectCount": 4,
-          "simulatorCount": 4,
+          "selectCount": 3,
+          "simulatorCount": 3,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
@@ -2715,8 +2800,8 @@
           "rlv": 670,
           "selectCount": 1,
           "simulatorCount": 1,
-          "batchTargetCount": 17,
-          "bomTargetCount": 20
+          "batchTargetCount": 1,
+          "bomTargetCount": 3
         },
         {
           "rlv": 675,
@@ -2727,8 +2812,8 @@
         },
         {
           "rlv": 680,
-          "selectCount": 2,
-          "simulatorCount": 2,
+          "selectCount": 21,
+          "simulatorCount": 14,
           "batchTargetCount": 7,
           "bomTargetCount": 0
         },
@@ -2741,10 +2826,10 @@
         },
         {
           "rlv": 690,
-          "selectCount": 216,
-          "simulatorCount": 174,
-          "batchTargetCount": 62,
-          "bomTargetCount": 10
+          "selectCount": 208,
+          "simulatorCount": 175,
+          "batchTargetCount": 58,
+          "bomTargetCount": 7
         },
         {
           "rlv": 700,
@@ -2755,43 +2840,57 @@
         },
         {
           "rlv": 701,
-          "selectCount": 11,
-          "simulatorCount": 11,
+          "selectCount": 15,
+          "simulatorCount": 16,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 702,
-          "selectCount": 5,
-          "simulatorCount": 7,
+          "selectCount": 6,
+          "simulatorCount": 8,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 703,
-          "selectCount": 6,
-          "simulatorCount": 4,
+          "selectCount": 7,
+          "simulatorCount": 5,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 704,
-          "selectCount": 2,
-          "simulatorCount": 2,
+          "selectCount": 7,
+          "simulatorCount": 4,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 705,
+          "selectCount": 4,
+          "simulatorCount": 1,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 706,
+          "selectCount": 3,
+          "simulatorCount": 1,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 710,
-          "selectCount": 14,
-          "simulatorCount": 14,
-          "batchTargetCount": 0,
+          "selectCount": 16,
+          "simulatorCount": 17,
+          "batchTargetCount": 1,
           "bomTargetCount": 0
         },
         {
           "rlv": 720,
-          "selectCount": 17,
-          "simulatorCount": 13,
+          "selectCount": 34,
+          "simulatorCount": 17,
           "batchTargetCount": 7,
           "bomTargetCount": 1
         },
@@ -2804,15 +2903,29 @@
         },
         {
           "rlv": 740,
-          "selectCount": 21,
-          "simulatorCount": 36,
-          "batchTargetCount": 22,
-          "bomTargetCount": 2
+          "selectCount": 43,
+          "simulatorCount": 51,
+          "batchTargetCount": 32,
+          "bomTargetCount": 1
+        },
+        {
+          "rlv": 742,
+          "selectCount": 1,
+          "simulatorCount": 1,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 743,
+          "selectCount": 4,
+          "simulatorCount": 4,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
         },
         {
           "rlv": 746,
-          "selectCount": 1,
-          "simulatorCount": 1,
+          "selectCount": 2,
+          "simulatorCount": 3,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
@@ -2836,36 +2949,36 @@
     "28d": {
       "window": {
         "days": 28,
-        "startDate": "2026-11-27",
-        "endDate": "2026-12-25"
+        "startDate": "2026-11-28",
+        "endDate": "2026-12-26"
       },
       "glance": {
         "activeUsers": {
-          "total": 517,
-          "new": 327,
-          "returning": 221,
-          "returningPct": 0.4274661508704062
+          "total": 521,
+          "new": 328,
+          "returning": 222,
+          "returningPct": 0.42610364683301344
         },
         "solver": {
-          "starts": 2017,
-          "completes": 1983,
+          "starts": 2073,
+          "completes": 2033,
           "fails": 20,
-          "completePct": 0.9831432821021319,
-          "humanStarts": 1470,
-          "humanCompletes": 1455,
+          "completePct": 0.980704293294742,
+          "humanStarts": 1482,
+          "humanCompletes": 1465,
           "humanFails": 11,
-          "humanCompletePct": 0.9897959183673469,
-          "macroCopies": 1353
+          "humanCompletePct": 0.9885290148448043,
+          "macroCopies": 1354
         },
         "batch": {
-          "starts": 190,
-          "completes": 176,
+          "starts": 197,
+          "completes": 185,
           "fails": 6,
           "cancelled": 0,
-          "completePct": 0.9263157894736842
+          "completePct": 0.9390862944162437
         },
         "bom": {
-          "calculates": 78,
+          "calculates": 77,
           "sentToBatch": 0,
           "handoffPct": 0
         },
@@ -2874,14 +2987,14 @@
           "wasmLoadFailed": 0
         },
         "api": {
-          "universalisCalls": 11113,
-          "universalisRealFails": 107,
-          "universalisNoListing": 208,
+          "universalisCalls": 11091,
+          "universalisRealFails": 96,
+          "universalisNoListing": 207,
           "universalisOtherFails": 0
         },
         "adoption": {
-          "batchStarts": 190,
-          "crossServerBatches": 177,
+          "batchStarts": 197,
+          "crossServerBatches": 185,
           "meldAdvisorRuns": 119,
           "meldApplies": 0
         }
@@ -2891,100 +3004,100 @@
           "path": "/simulator",
           "title": "製作模擬",
           "family": "craft",
-          "views": 1183,
-          "users": 347,
-          "sessions": 1007,
-          "engagement": 0.6425024826216484,
-          "bounce": 0.35749751737835156,
-          "avgSession": 0.06554121151936444
+          "views": 1191,
+          "users": 346,
+          "sessions": 1005,
+          "engagement": 0.6398009950248756,
+          "bounce": 0.36019900497512436,
+          "avgSession": 0.06467661691542288
         },
         {
           "path": "/batch",
           "title": "批量製作",
           "family": "craft",
-          "views": 475,
-          "users": 129,
-          "sessions": 365,
-          "engagement": 0.6465753424657534,
-          "bounce": 0.35342465753424657,
-          "avgSession": 4.638356164383562
+          "views": 484,
+          "users": 130,
+          "sessions": 363,
+          "engagement": 0.650137741046832,
+          "bounce": 0.349862258953168,
+          "avgSession": 4.958677685950414
         },
         {
           "path": "/",
           "title": "吐司工坊",
           "family": "core",
-          "views": 432,
+          "views": 431,
           "users": 194,
-          "sessions": 374,
-          "engagement": 0.7379679144385026,
-          "bounce": 0.2620320855614973,
-          "avgSession": 1.6818181818181819
+          "sessions": 372,
+          "engagement": 0.7338709677419355,
+          "bounce": 0.2661290322580645,
+          "avgSession": 1.6693548387096775
         },
         {
           "path": "/gearset",
           "title": "配裝管理",
           "family": "craft",
-          "views": 376,
-          "users": 134,
-          "sessions": 265,
-          "engagement": 0.9018867924528302,
-          "bounce": 0.09811320754716982,
-          "avgSession": 5.166037735849057
-        },
-        {
-          "path": "/bom",
-          "title": "購物清單",
-          "family": "craft",
-          "views": 194,
-          "users": 58,
-          "sessions": 128,
-          "engagement": 0.5703125,
-          "bounce": 0.4296875,
-          "avgSession": 10.53125
+          "views": 373,
+          "users": 135,
+          "sessions": 263,
+          "engagement": 0.9049429657794676,
+          "bounce": 0.09505703422053231,
+          "avgSession": 5.228136882129277
         },
         {
           "path": "/timer",
           "title": "採集計時器",
           "family": "gather",
-          "views": 192,
+          "views": 194,
           "users": 21,
-          "sessions": 156,
-          "engagement": 0.9487179487179487,
-          "bounce": 0.05128205128205128,
-          "avgSession": 0.532051282051282
+          "sessions": 157,
+          "engagement": 0.9426751592356688,
+          "bounce": 0.05732484076433121,
+          "avgSession": 0.5095541401273885
+        },
+        {
+          "path": "/bom",
+          "title": "購物清單",
+          "family": "craft",
+          "views": 192,
+          "users": 58,
+          "sessions": 124,
+          "engagement": 0.5887096774193549,
+          "bounce": 0.4112903225806452,
+          "avgSession": 11.056451612903226
         },
         {
           "path": "/company-craft",
           "title": "部隊工坊",
           "family": "company",
-          "views": 38,
-          "users": 21,
-          "sessions": 34,
-          "engagement": 0.6764705882352942,
-          "bounce": 0.3235294117647059,
-          "avgSession": 6.823529411764706
+          "views": 40,
+          "users": 22,
+          "sessions": 36,
+          "engagement": 0.6666666666666666,
+          "bounce": 0.3333333333333333,
+          "avgSession": 6.666666666666667
         },
         {
           "path": "/changelog",
           "title": "更新日誌",
           "family": "meta",
-          "views": 37,
-          "users": 22,
-          "sessions": 34,
-          "engagement": 0.7941176470588235,
-          "bounce": 0.20588235294117646,
-          "avgSession": 7.735294117647059
+          "views": 32,
+          "users": 20,
+          "sessions": 29,
+          "engagement": 0.8275862068965517,
+          "bounce": 0.1724137931034483,
+          "avgSession": 9.068965517241379
         },
         {
           "path": "/settings",
           "title": "設定",
           "family": "meta",
-          "views": 28,
-          "users": 16,
-          "sessions": 21,
-          "engagement": 0.9523809523809523,
-          "bounce": 0.047619047619047616,
-          "avgSession": 14.380952380952381
+          "views": 29,
+          "users": 17,
+          "sessions": 22,
+          "engagement": 0.9090909090909091,
+          "bounce": 0.09090909090909091,
+          "avgSession": 19.636363636363637
         },
         {
           "path": "/admin/ga",
@@ -3013,70 +3126,70 @@
           "title": "吐司工坊 - FFXIV 製作助手｜製作模擬器與批量製作工具",
           "family": "meta",
           "views": 0,
-          "users": 517,
-          "sessions": 1911,
-          "engagement": 0.5667189952904239,
-          "bounce": 0.43328100470957615,
-          "avgSession": 34.031397174254316
+          "users": 521,
+          "sessions": 1889,
+          "engagement": 0.5669666490206459,
+          "bounce": 0.43303335097935414,
+          "avgSession": 35.066701958708315
         }
       ],
       "solverFunnel": [
         {
           "step": "solver_start",
-          "count": 2017,
+          "count": 2073,
           "tone": "neutral"
         },
         {
           "step": "solver_complete",
-          "count": 1983,
+          "count": 2033,
           "tone": "success"
         },
         {
           "step": "solver_macro_copy",
-          "count": 1353,
+          "count": 1354,
           "tone": "success"
         }
       ],
       "batchFunnel": [
         {
           "step": "batch_add",
-          "count": 1444,
+          "count": 1450,
           "tone": "neutral"
         },
         {
           "step": "batch_start",
-          "count": 190,
+          "count": 197,
           "tone": "neutral"
         },
         {
           "step": "batch_complete",
-          "count": 176,
+          "count": 185,
           "tone": "success"
         }
       ],
       "simulatorFunnel": {
         "entry": {
           "label": "/simulator page_view",
-          "count": 1183,
-          "users": 347
+          "count": 1191,
+          "users": 346
         },
         "macroCopy": {
           "label": "solver_macro_copy",
-          "count": 1353,
+          "count": 1354,
           "users": 92
         },
         "globalContext": [
           {
             "label": "recipe_select (any page)",
-            "count": 1750
+            "count": 1813
           },
           {
             "label": "solver_start (any page)",
-            "count": 2017
+            "count": 2073
           },
           {
             "label": "solver_complete (any page)",
-            "count": 1983
+            "count": 2033
           }
         ]
       },
@@ -3116,31 +3229,31 @@
       "vitals": [
         {
           "metric": "INP",
-          "good": 806,
+          "good": 810,
           "ni": 80,
-          "poor": 35
+          "poor": 36
         },
         {
           "metric": "TTFB",
-          "good": 1542,
+          "good": 1540,
           "ni": 90,
-          "poor": 25
+          "poor": 24
         },
         {
           "metric": "CLS",
-          "good": 734,
-          "ni": 56,
-          "poor": 82
+          "good": 740,
+          "ni": 55,
+          "poor": 79
         },
         {
           "metric": "FCP",
-          "good": 798,
+          "good": 803,
           "ni": 49,
           "poor": 13
         },
         {
           "metric": "LCP",
-          "good": 748,
+          "good": 754,
           "ni": 31,
           "poor": 8
         }
@@ -3149,15 +3262,15 @@
         {
           "name": "Batch prep → Optimize",
           "label": "batch_add_recipe → batch_opt_start",
-          "from": 1444,
-          "to": 190,
+          "from": 1450,
+          "to": 197,
           "flag": "danger",
           "note": "轉換偏低"
         },
         {
           "name": "BOM → Consumed",
           "label": "bom_calculate → (any consume)",
-          "from": 78,
+          "from": 77,
           "to": 1,
           "flag": "danger",
           "note": "轉換偏低"
@@ -3166,71 +3279,71 @@
       "marketRegion": [
         {
           "event": "solver_start",
-          "notset": 7,
+          "notset": 43,
           "unset": 0,
-          "cht": 1632,
-          "intl": 378
+          "cht": 1655,
+          "intl": 375
         },
         {
           "event": "solver_complete",
-          "notset": 7,
+          "notset": 38,
           "unset": 0,
-          "cht": 1604,
-          "intl": 372
+          "cht": 1626,
+          "intl": 369
         },
         {
           "event": "solver_macro_copy",
-          "notset": 7,
+          "notset": 4,
           "unset": 0,
-          "cht": 1276,
-          "intl": 70
+          "cht": 1282,
+          "intl": 68
         },
         {
           "event": "batch_optimization_start",
-          "notset": 1,
+          "notset": 5,
           "unset": 0,
-          "cht": 148,
+          "cht": 151,
           "intl": 41
         },
         {
           "event": "batch_optimization_complete",
-          "notset": 1,
+          "notset": 5,
           "unset": 0,
-          "cht": 135,
+          "cht": 140,
           "intl": 40
         },
         {
           "event": "bom_calculate",
           "notset": 0,
           "unset": 0,
-          "cht": 27,
+          "cht": 26,
           "intl": 51
         }
       ],
       "gearBucketBreakdown": [
         {
           "bucket": "entry",
-          "starts": 156,
-          "completes": 151,
+          "starts": 153,
+          "completes": 148,
           "fails": 5,
-          "completeRate": 0.967948717948718,
-          "failRate": 0.03205128205128205
+          "completeRate": 0.9673202614379085,
+          "failRate": 0.032679738562091505
         },
         {
           "bucket": "mid",
-          "starts": 468,
-          "completes": 463,
+          "starts": 487,
+          "completes": 482,
           "fails": 4,
-          "completeRate": 0.9893162393162394,
-          "failRate": 0.008547008547008548
+          "completeRate": 0.9897330595482546,
+          "failRate": 0.008213552361396304
         },
         {
           "bucket": "bis",
-          "starts": 846,
-          "completes": 841,
+          "starts": 842,
+          "completes": 835,
           "fails": 2,
-          "completeRate": 0.9940898345153665,
-          "failRate": 0.002364066193853428
+          "completeRate": 0.9916864608076009,
+          "failRate": 0.0023752969121140144
         }
       ],
       "misuseSignals": [
@@ -3245,8 +3358,8 @@
           "type": "large_queue_in_simulator",
           "label": "模擬器塞入大量佇列",
           "gloss": "Queued many recipes in the single-recipe simulator — batch crafting is the intended tool.",
-          "eventCount": 23,
-          "affectedUsers": 13
+          "eventCount": 24,
+          "affectedUsers": 14
         },
         {
           "type": "bom_without_quantity",
@@ -3261,12 +3374,12 @@
           {
             "api": "universalis",
             "status": 404,
-            "count": 213
+            "count": 212
           },
           {
             "api": "universalis",
             "status": 0,
-            "count": 112
+            "count": 100
           },
           {
             "api": "xivapi",
@@ -3279,7 +3392,7 @@
             "api": "universalis",
             "endpoint": "陸行鳥/35572",
             "status": 404,
-            "count": 40
+            "count": 39
           },
           {
             "api": "universalis",
@@ -3397,7 +3510,7 @@
           },
           {
             "rlv": 100,
-            "events": 46
+            "events": 24
           },
           {
             "rlv": 110,
@@ -3409,14 +3522,10 @@
           },
           {
             "rlv": 133,
-            "events": 3
+            "events": 2
           },
           {
             "rlv": 136,
-            "events": 1
-          },
-          {
-            "rlv": 142,
             "events": 1
           },
           {
@@ -3429,15 +3538,11 @@
           },
           {
             "rlv": 150,
-            "events": 11
+            "events": 10
           },
           {
             "rlv": 160,
             "events": 8
-          },
-          {
-            "rlv": 180,
-            "events": 1
           },
           {
             "rlv": 255,
@@ -3473,7 +3578,7 @@
           },
           {
             "rlv": 290,
-            "events": 19
+            "events": 18
           },
           {
             "rlv": 300,
@@ -3528,6 +3633,10 @@
             "events": 5
           },
           {
+            "rlv": 512,
+            "events": 2
+          },
+          {
             "rlv": 513,
             "events": 94
           },
@@ -3537,7 +3646,7 @@
           },
           {
             "rlv": 520,
-            "events": 12
+            "events": 13
           },
           {
             "rlv": 525,
@@ -3557,7 +3666,7 @@
           },
           {
             "rlv": 545,
-            "events": 21
+            "events": 20
           },
           {
             "rlv": 550,
@@ -3569,7 +3678,7 @@
           },
           {
             "rlv": 560,
-            "events": 14
+            "events": 12
           },
           {
             "rlv": 570,
@@ -3613,11 +3722,11 @@
           },
           {
             "rlv": 650,
-            "events": 39
+            "events": 36
           },
           {
             "rlv": 653,
-            "events": 14
+            "events": 12
           },
           {
             "rlv": 656,
@@ -3625,31 +3734,31 @@
           },
           {
             "rlv": 660,
-            "events": 22
+            "events": 24
           },
           {
             "rlv": 665,
-            "events": 13
+            "events": 11
           },
           {
             "rlv": 670,
-            "events": 6
+            "events": 5
           },
           {
             "rlv": 675,
-            "events": 9
-          },
-          {
-            "rlv": 680,
-            "events": 10
-          },
-          {
-            "rlv": 685,
             "events": 8
           },
           {
+            "rlv": 680,
+            "events": 27
+          },
+          {
+            "rlv": 685,
+            "events": 7
+          },
+          {
             "rlv": 690,
-            "events": 348
+            "events": 362
           },
           {
             "rlv": 700,
@@ -3657,35 +3766,35 @@
           },
           {
             "rlv": 701,
-            "events": 37
+            "events": 41
           },
           {
             "rlv": 702,
-            "events": 8
+            "events": 9
           },
           {
             "rlv": 703,
-            "events": 6
-          },
-          {
-            "rlv": 704,
-            "events": 6
-          },
-          {
-            "rlv": 705,
             "events": 7
           },
           {
+            "rlv": 704,
+            "events": 11
+          },
+          {
+            "rlv": 705,
+            "events": 11
+          },
+          {
             "rlv": 706,
-            "events": 4
+            "events": 7
           },
           {
             "rlv": 710,
-            "events": 144
+            "events": 146
           },
           {
             "rlv": 720,
-            "events": 109
+            "events": 126
           },
           {
             "rlv": 721,
@@ -3705,7 +3814,7 @@
           },
           {
             "rlv": 740,
-            "events": 71
+            "events": 95
           },
           {
             "rlv": 741,
@@ -3713,11 +3822,15 @@
           },
           {
             "rlv": 742,
-            "events": 14
+            "events": 15
+          },
+          {
+            "rlv": 743,
+            "events": 4
           },
           {
             "rlv": 746,
-            "events": 4
+            "events": 5
           },
           {
             "rlv": 748,
@@ -3740,90 +3853,90 @@
           {
             "isExpert": false,
             "isCollectable": false,
-            "starts": 985,
-            "completes": 974,
-            "macroCopies": 893,
-            "completeRate": 0.9888324873096447,
-            "macroCopyRate": 0.9168377823408624
+            "starts": 991,
+            "completes": 978,
+            "macroCopies": 877,
+            "completeRate": 0.9868819374369324,
+            "macroCopyRate": 0.8967280163599182
           },
           {
             "isExpert": false,
             "isCollectable": true,
-            "starts": 373,
-            "completes": 369,
-            "macroCopies": 346,
-            "completeRate": 0.9892761394101877,
-            "macroCopyRate": 0.9376693766937669
+            "starts": 363,
+            "completes": 359,
+            "macroCopies": 345,
+            "completeRate": 0.9889807162534435,
+            "macroCopyRate": 0.9610027855153204
           },
           {
             "isExpert": true,
             "isCollectable": false,
-            "starts": 14,
-            "completes": 14,
-            "macroCopies": 17,
+            "starts": 21,
+            "completes": 21,
+            "macroCopies": 22,
             "completeRate": 1,
-            "macroCopyRate": 1.2142857142857142
+            "macroCopyRate": 1.0476190476190477
           },
           {
             "isExpert": true,
             "isCollectable": true,
-            "starts": 98,
-            "completes": 98,
-            "macroCopies": 97,
+            "starts": 107,
+            "completes": 107,
+            "macroCopies": 110,
             "completeRate": 1,
-            "macroCopyRate": 0.9897959183673469
+            "macroCopyRate": 1.02803738317757
           }
         ],
         "craftKindBreakdown": [
           {
             "kind": "normal",
-            "starts": 1068,
-            "completes": 1054,
-            "macroCopies": 954,
-            "completeRate": 0.9868913857677902,
-            "macroCopyRate": 0.905123339658444
+            "starts": 1063,
+            "completes": 1047,
+            "macroCopies": 944,
+            "completeRate": 0.9849482596425212,
+            "macroCopyRate": 0.9016236867239733
           },
           {
             "kind": "quick",
-            "starts": 290,
-            "completes": 289,
-            "macroCopies": 285,
-            "completeRate": 0.996551724137931,
-            "macroCopyRate": 0.986159169550173
+            "starts": 291,
+            "completes": 290,
+            "macroCopies": 278,
+            "completeRate": 0.9965635738831615,
+            "macroCopyRate": 0.9586206896551724
           },
           {
             "kind": "expert",
-            "starts": 112,
-            "completes": 112,
-            "macroCopies": 114,
+            "starts": 128,
+            "completes": 128,
+            "macroCopies": 132,
             "completeRate": 1,
-            "macroCopyRate": 1.0178571428571428
+            "macroCopyRate": 1.03125
           }
         ]
       },
       "byRegion": {
         "solver": {
           "cht": {
-            "value": 1632,
-            "secondary": "1604 完成",
-            "sparkPct": 0.9828431372549019
+            "value": 1655,
+            "secondary": "1626 完成",
+            "sparkPct": 0.9824773413897281
           },
           "intl": {
-            "value": 378,
-            "secondary": "372 完成",
-            "sparkPct": 0.9841269841269841
+            "value": 375,
+            "secondary": "369 完成",
+            "sparkPct": 0.984
           },
           "unset": {
-            "value": 7,
-            "secondary": "7 完成",
-            "sparkPct": 1
+            "value": 43,
+            "secondary": "38 完成",
+            "sparkPct": 0.8837209302325582
           }
         },
         "batch": {
           "cht": {
-            "value": 148,
-            "secondary": "135 完成",
-            "sparkPct": 0.9121621621621622
+            "value": 151,
+            "secondary": "140 完成",
+            "sparkPct": 0.9271523178807947
           },
           "intl": {
             "value": 41,
@@ -3831,14 +3944,14 @@
             "sparkPct": 0.975609756097561
           },
           "unset": {
-            "value": 1,
-            "secondary": "1 完成",
+            "value": 5,
+            "secondary": "5 完成",
             "sparkPct": 1
           }
         },
         "bom": {
           "cht": {
-            "value": 27,
+            "value": 26,
             "secondary": "0 → 批次",
             "sparkPct": 0
           },
@@ -3981,14 +4094,14 @@
           "selectCount": 1,
           "simulatorCount": 1,
           "batchTargetCount": 9,
-          "bomTargetCount": 8
+          "bomTargetCount": 7
         },
         {
           "rlv": 19,
           "selectCount": 0,
           "simulatorCount": 0,
           "batchTargetCount": 9,
-          "bomTargetCount": 7
+          "bomTargetCount": 6
         },
         {
           "rlv": 20,
@@ -4216,8 +4329,8 @@
         },
         {
           "rlv": 100,
-          "selectCount": 46,
-          "simulatorCount": 40,
+          "selectCount": 24,
+          "simulatorCount": 24,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
@@ -4251,8 +4364,8 @@
         },
         {
           "rlv": 133,
-          "selectCount": 3,
-          "simulatorCount": 2,
+          "selectCount": 2,
+          "simulatorCount": 1,
           "batchTargetCount": 2,
           "bomTargetCount": 3
         },
@@ -4272,8 +4385,8 @@
         },
         {
           "rlv": 142,
-          "selectCount": 1,
-          "simulatorCount": 1,
+          "selectCount": 0,
+          "simulatorCount": 0,
           "batchTargetCount": 1,
           "bomTargetCount": 3
         },
@@ -4293,8 +4406,8 @@
         },
         {
           "rlv": 150,
-          "selectCount": 11,
-          "simulatorCount": 12,
+          "selectCount": 10,
+          "simulatorCount": 11,
           "batchTargetCount": 4,
           "bomTargetCount": 4
         },
@@ -4307,8 +4420,8 @@
         },
         {
           "rlv": 180,
-          "selectCount": 1,
-          "simulatorCount": 1,
+          "selectCount": 0,
+          "simulatorCount": 0,
           "batchTargetCount": 2,
           "bomTargetCount": 3
         },
@@ -4338,7 +4451,7 @@
           "selectCount": 11,
           "simulatorCount": 6,
           "batchTargetCount": 2,
-          "bomTargetCount": 21
+          "bomTargetCount": 20
         },
         {
           "rlv": 265,
@@ -4351,7 +4464,7 @@
           "rlv": 270,
           "selectCount": 20,
           "simulatorCount": 15,
-          "batchTargetCount": 1,
+          "batchTargetCount": 0,
           "bomTargetCount": 5
         },
         {
@@ -4372,14 +4485,14 @@
           "rlv": 279,
           "selectCount": 9,
           "simulatorCount": 5,
-          "batchTargetCount": 11,
+          "batchTargetCount": 8,
           "bomTargetCount": 4
         },
         {
           "rlv": 282,
           "selectCount": 3,
           "simulatorCount": 4,
-          "batchTargetCount": 18,
+          "batchTargetCount": 15,
           "bomTargetCount": 5
         },
         {
@@ -4398,8 +4511,8 @@
         },
         {
           "rlv": 290,
-          "selectCount": 19,
-          "simulatorCount": 30,
+          "selectCount": 18,
+          "simulatorCount": 28,
           "batchTargetCount": 37,
           "bomTargetCount": 54
         },
@@ -4492,7 +4605,7 @@
           "selectCount": 45,
           "simulatorCount": 40,
           "batchTargetCount": 20,
-          "bomTargetCount": 59
+          "bomTargetCount": 56
         },
         {
           "rlv": 440,
@@ -4505,7 +4618,7 @@
           "rlv": 450,
           "selectCount": 0,
           "simulatorCount": 0,
-          "batchTargetCount": 6,
+          "batchTargetCount": 4,
           "bomTargetCount": 1
         },
         {
@@ -4520,6 +4633,13 @@
           "selectCount": 0,
           "simulatorCount": 0,
           "batchTargetCount": 1,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 512,
+          "selectCount": 2,
+          "simulatorCount": 3,
+          "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
@@ -4538,8 +4658,8 @@
         },
         {
           "rlv": 520,
-          "selectCount": 12,
-          "simulatorCount": 9,
+          "selectCount": 13,
+          "simulatorCount": 10,
           "batchTargetCount": 2,
           "bomTargetCount": 2
         },
@@ -4554,7 +4674,7 @@
           "rlv": 530,
           "selectCount": 7,
           "simulatorCount": 3,
-          "batchTargetCount": 28,
+          "batchTargetCount": 29,
           "bomTargetCount": 60
         },
         {
@@ -4568,13 +4688,13 @@
           "rlv": 540,
           "selectCount": 14,
           "simulatorCount": 8,
-          "batchTargetCount": 84,
-          "bomTargetCount": 78
+          "batchTargetCount": 85,
+          "bomTargetCount": 77
         },
         {
           "rlv": 545,
-          "selectCount": 21,
-          "simulatorCount": 37,
+          "selectCount": 20,
+          "simulatorCount": 28,
           "batchTargetCount": 39,
           "bomTargetCount": 56
         },
@@ -4582,22 +4702,22 @@
           "rlv": 550,
           "selectCount": 3,
           "simulatorCount": 4,
-          "batchTargetCount": 72,
+          "batchTargetCount": 73,
           "bomTargetCount": 110
         },
         {
           "rlv": 555,
           "selectCount": 14,
           "simulatorCount": 16,
-          "batchTargetCount": 18,
+          "batchTargetCount": 19,
           "bomTargetCount": 18
         },
         {
           "rlv": 560,
-          "selectCount": 14,
-          "simulatorCount": 13,
+          "selectCount": 12,
+          "simulatorCount": 11,
           "batchTargetCount": 21,
-          "bomTargetCount": 52
+          "bomTargetCount": 48
         },
         {
           "rlv": 570,
@@ -4671,73 +4791,73 @@
         },
         {
           "rlv": 650,
-          "selectCount": 39,
-          "simulatorCount": 35,
+          "selectCount": 36,
+          "simulatorCount": 33,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 653,
-          "selectCount": 14,
-          "simulatorCount": 11,
+          "selectCount": 12,
+          "simulatorCount": 9,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 656,
           "selectCount": 20,
-          "simulatorCount": 18,
-          "batchTargetCount": 0,
-          "bomTargetCount": 0
-        },
-        {
-          "rlv": 660,
-          "selectCount": 22,
-          "simulatorCount": 14,
-          "batchTargetCount": 0,
-          "bomTargetCount": 0
-        },
-        {
-          "rlv": 665,
-          "selectCount": 13,
-          "simulatorCount": 13,
-          "batchTargetCount": 0,
-          "bomTargetCount": 0
-        },
-        {
-          "rlv": 670,
-          "selectCount": 6,
-          "simulatorCount": 6,
-          "batchTargetCount": 33,
-          "bomTargetCount": 44
-        },
-        {
-          "rlv": 675,
-          "selectCount": 9,
           "simulatorCount": 19,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
+          "rlv": 660,
+          "selectCount": 24,
+          "simulatorCount": 16,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 665,
+          "selectCount": 11,
+          "simulatorCount": 11,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 670,
+          "selectCount": 5,
+          "simulatorCount": 5,
+          "batchTargetCount": 33,
+          "bomTargetCount": 42
+        },
+        {
+          "rlv": 675,
+          "selectCount": 8,
+          "simulatorCount": 9,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
           "rlv": 680,
-          "selectCount": 10,
-          "simulatorCount": 12,
+          "selectCount": 27,
+          "simulatorCount": 22,
           "batchTargetCount": 9,
           "bomTargetCount": 0
         },
         {
           "rlv": 685,
-          "selectCount": 8,
-          "simulatorCount": 10,
-          "batchTargetCount": 77,
+          "selectCount": 7,
+          "simulatorCount": 7,
+          "batchTargetCount": 78,
           "bomTargetCount": 1
         },
         {
           "rlv": 690,
-          "selectCount": 348,
-          "simulatorCount": 263,
-          "batchTargetCount": 130,
-          "bomTargetCount": 31
+          "selectCount": 362,
+          "simulatorCount": 271,
+          "batchTargetCount": 129,
+          "bomTargetCount": 29
         },
         {
           "rlv": 700,
@@ -4748,57 +4868,57 @@
         },
         {
           "rlv": 701,
-          "selectCount": 37,
-          "simulatorCount": 30,
+          "selectCount": 41,
+          "simulatorCount": 35,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 702,
-          "selectCount": 8,
-          "simulatorCount": 9,
+          "selectCount": 9,
+          "simulatorCount": 10,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 703,
-          "selectCount": 6,
-          "simulatorCount": 4,
-          "batchTargetCount": 0,
-          "bomTargetCount": 0
-        },
-        {
-          "rlv": 704,
-          "selectCount": 6,
-          "simulatorCount": 5,
-          "batchTargetCount": 0,
-          "bomTargetCount": 0
-        },
-        {
-          "rlv": 705,
           "selectCount": 7,
           "simulatorCount": 5,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
+          "rlv": 704,
+          "selectCount": 11,
+          "simulatorCount": 7,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 705,
+          "selectCount": 11,
+          "simulatorCount": 6,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
           "rlv": 706,
-          "selectCount": 4,
-          "simulatorCount": 2,
+          "selectCount": 7,
+          "simulatorCount": 3,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 710,
-          "selectCount": 144,
-          "simulatorCount": 45,
-          "batchTargetCount": 0,
+          "selectCount": 146,
+          "simulatorCount": 48,
+          "batchTargetCount": 1,
           "bomTargetCount": 0
         },
         {
           "rlv": 720,
-          "selectCount": 109,
-          "simulatorCount": 54,
+          "selectCount": 126,
+          "simulatorCount": 58,
           "batchTargetCount": 20,
           "bomTargetCount": 1
         },
@@ -4832,9 +4952,9 @@
         },
         {
           "rlv": 740,
-          "selectCount": 71,
-          "simulatorCount": 119,
-          "batchTargetCount": 22,
+          "selectCount": 95,
+          "simulatorCount": 134,
+          "batchTargetCount": 32,
           "bomTargetCount": 2
         },
         {
@@ -4846,15 +4966,22 @@
         },
         {
           "rlv": 742,
-          "selectCount": 14,
-          "simulatorCount": 3,
+          "selectCount": 15,
+          "simulatorCount": 4,
+          "batchTargetCount": 0,
+          "bomTargetCount": 0
+        },
+        {
+          "rlv": 743,
+          "selectCount": 4,
+          "simulatorCount": 4,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
         {
           "rlv": 746,
-          "selectCount": 4,
-          "simulatorCount": 5,
+          "selectCount": 5,
+          "simulatorCount": 7,
           "batchTargetCount": 0,
           "bomTargetCount": 0
         },
@@ -4887,7 +5014,7 @@
           "bomTargetCount": 0
         }
       ],
-      "toolUsageNoRecipeCount": 92
+      "toolUsageNoRecipeCount": 88
     }
   }
 }
